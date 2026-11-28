@@ -59,5 +59,14 @@ namespace TimeLord_Shapovalova.Pages
                 start.Content = "Начать";
             }
         }
+
+        private void Interval(object sender, RoutedEventArgs e)
+        {
+            if(start_stopwatch==true)
+            {
+                string time2 = time.Content.ToString();
+                Inter.Items.Add(time2);
+            }
+        }
     }
 }

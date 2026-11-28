@@ -23,6 +23,15 @@ namespace TimeLord_Shapovalova
         public MainWindow()
         {
             InitializeComponent();
+            OpenPages(pages.Stopwatch);
+        }
+        public enum pages
+        {
+            Stopwatch
+        }
+        public void OpenPages(pages _page)
+        {
+            if(_page == pages.Stopwatch) frame.Navigate(new Pages.Stopwatch());
         }
     }
 }

@@ -27,11 +27,18 @@ namespace TimeLord_Shapovalova
         }
         public enum pages
         {
-            Stopwatch
+            Stopwatch,
+            Timer
         }
         public void OpenPages(pages _page)
         {
             if(_page == pages.Stopwatch) frame.Navigate(new Pages.Stopwatch());
+            if (_page == pages.Timer) frame.Navigate(new Pages.Timer());
+        }
+
+        private void sled_str(object sender, RoutedEventArgs e)
+        {
+            OpenPages(pages.Timer);
         }
     }
 }

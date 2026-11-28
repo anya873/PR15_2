@@ -7,6 +7,7 @@
         mc:Ignorable="d"
         Title="Time Lord" Height="450" Width="800" MinHeight="450" MinWidth="800">
     <Grid>
-        <Frame x:Name="frame" NavigationUIVisibility="Hidden"/>
+        <Frame x:Name="frame" NavigationUIVisibility="Hidden" Margin="0,25,0,0"/>
+        <Button Click="sled_str" Content="След" HorizontalAlignment="Left" Margin="707,0,0,0" VerticalAlignment="Top" Width="62"/>
     </Grid>
 </Window>
